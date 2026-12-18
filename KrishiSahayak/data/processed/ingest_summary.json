@@ -1,0 +1,263 @@
+{
+  "input_dir": "data\\pdfs",
+  "output_dir": "data\\processed",
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "files_processed": 15,
+  "files_with_errors": 0,
+  "files_skipped_unsupported": 0,
+  "total_chunks": 154,
+  "documents": [
+    {
+      "document": "1.pdf",
+      "chunks": 7,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "note": null,
+      "pages_total": 3,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 3,
+      "needs_review": false
+    },
+    {
+      "document": "10.pdf",
+      "chunks": 12,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": null,
+      "pages_total": 6,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 6,
+      "needs_review": false
+    },
+    {
+      "document": "11.pdf",
+      "chunks": 5,
+      "pages": [
+        1,
+        2
+      ],
+      "note": null,
+      "pages_total": 2,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 2,
+      "needs_review": false
+    },
+    {
+      "document": "12.pdf",
+      "chunks": 11,
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": null,
+      "pages_total": 4,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 4,
+      "needs_review": false
+    },
+    {
+      "document": "13.pdf",
+      "chunks": 11,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "note": null,
+      "pages_total": 3,
+      "pages_without_text": [],
+      "legacy_fonts": [
+        "ABCDEE+DVOT-Surekh"
+      ],
+      "repaired_pages": 3,
+      "needs_review": true
+    },
+    {
+      "document": "14.pdf",
+      "chunks": 7,
+      "pages": [
+        1,
+        2
+      ],
+      "note": null,
+      "pages_total": 2,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 2,
+      "needs_review": false
+    },
+    {
+      "document": "15.pdf",
+      "chunks": 6,
+      "pages": [
+        1,
+        2
+      ],
+      "note": null,
+      "pages_total": 2,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 2,
+      "needs_review": false
+    },
+    {
+      "document": "2.pdf",
+      "chunks": 8,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "note": null,
+      "pages_total": 3,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 3,
+      "needs_review": false
+    },
+    {
+      "document": "3.pdf",
+      "chunks": 15,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": null,
+      "pages_total": 6,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 6,
+      "needs_review": false
+    },
+    {
+      "document": "4.pdf",
+      "chunks": 16,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": null,
+      "pages_total": 6,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 6,
+      "needs_review": false
+    },
+    {
+      "document": "5.pdf",
+      "chunks": 15,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": null,
+      "pages_total": 6,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 6,
+      "needs_review": false
+    },
+    {
+      "document": "6.pdf",
+      "chunks": 15,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": null,
+      "pages_total": 6,
+      "pages_without_text": [],
+      "legacy_fonts": [
+        "ABCDEE+DVOT-SurekhMR",
+        "ABCDEE+DVOT-SurekhMR,Bold"
+      ],
+      "repaired_pages": 6,
+      "needs_review": true
+    },
+    {
+      "document": "7.pdf",
+      "chunks": 7,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "note": null,
+      "pages_total": 3,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 3,
+      "needs_review": false
+    },
+    {
+      "document": "8.pdf",
+      "chunks": 12,
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": null,
+      "pages_total": 4,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 4,
+      "needs_review": false
+    },
+    {
+      "document": "9.pdf",
+      "chunks": 7,
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "note": null,
+      "pages_total": 3,
+      "pages_without_text": [],
+      "legacy_fonts": [],
+      "repaired_pages": 3,
+      "needs_review": false
+    }
+  ],
+  "documents_needing_review": [
+    "13.pdf",
+    "6.pdf"
+  ],
+  "errors": [],
+  "skipped_unsupported": [],
+  "chunks_file": "data\\processed\\chunks.jsonl"
+}
